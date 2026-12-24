@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.jpg binary
+*.gif binary
+*.woff2 binary
+# built files: left out of the language figures and folded in reviews
+/index.html linguist-generated
+/assets/** linguist-generated
+# the design kit is somebody else's work
+/source/src/kit/** linguist-vendored

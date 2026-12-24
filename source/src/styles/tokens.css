@@ -1,0 +1,24 @@
+/* Three layers: the kit's :root block from the brand colours, what the brand adds, and what a component reads. */
+:root {
+  color-scheme: only light;
+  --p-bg: #edf1f1; --p-surface: #dde5e5; --p-ink: #13202a; --p-muted: #51606a;
+  --p-accent: #13202a; --p-accent-ink: #edf1f1; --p-action: #13202a; --p-action-ink: #edf1f1;
+  --p-inv-bg: #13202a; --p-inv-surface: #202c36; --p-inv-ink: #edf1f1; --p-inv-muted: #929a9f;
+  --p-inv-accent: #edf1f1; --p-inv-accent-ink: #13202a; --p-inv-action: #edf1f1; --p-inv-action-ink: #13202a;
+  --font-display: "Host Grotesk", system-ui, sans-serif; --font-text: "Host Grotesk", system-ui, sans-serif;
+  --display-weight: 500; --display-tracking: -0.035em; --display-tracking-xl: -0.04em;
+
+  /* the brand's own: thermal paper, the shop counter, and the pink stripe of a roll that runs out */
+  --p-paper: #fbfcfa; --p-counter: #8fb5b0; --p-counter-2: #a9c8c3; --p-counter-3: #5d8a86;
+  --p-pink: #d41f59; --p-pink-soft: #ffd3df; --p-pink-ink: #ab1547;
+
+  /* semantic: pink says "about to charge you" and nothing else */
+  --paper: var(--p-paper); --paper-ink: var(--p-ink); --paper-line: color-mix(in oklab, var(--p-ink) 16%, var(--p-paper));
+  --counter: var(--p-counter); --counter-lit: var(--p-counter-2); --counter-deep: var(--p-counter-3);
+  --due: var(--p-pink); --due-soft: var(--p-pink-soft); --due-ink: var(--p-pink-ink);
+  --error: #9a3412;
+
+  /* components */
+  --slip-shadow: 0 1px 1px rgb(19 32 42 / .10), 0 10px 22px -8px rgb(19 32 42 / .28);
+  --t-h3: 20px;
+}
