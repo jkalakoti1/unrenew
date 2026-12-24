@@ -4,6 +4,8 @@
 
 **A subscription tracker that reads your bank statement on your own device and shows the last safe day to cancel each charge.**
 
+**[Open the live site](https://jkalakoti1.github.io/unrenew/)** and press **Try an example**.
+
 ![A receipt prints itself with every subscription charge of the next 12 months](docs/images/receipt.gif)
 
 ## The problem
@@ -53,11 +55,10 @@ The companies in the pictures are invented.
 
 ## Try it
 
-1. Choose **Code**, then **Download ZIP**, and unpack it.
-2. Double-click `index.html`.
-3. Press **Try an example**.
+Open **[jkalakoti1.github.io/unrenew](https://jkalakoti1.github.io/unrenew/)** and press **Try an example**.
 
-It needs no installation and no server, and it works offline.
+To run it from your own computer, choose **Code**, then **Download ZIP**, unpack it and double-click `index.html`. It needs no
+installation and no server, and it works offline.
 
 ## How it is built
 

@@ -57,8 +57,12 @@ s('example', 'Example', /example\s?(plus|premium)/i, 'video', 'https://example.c
 In order: a short id, the name shown, a pattern for the bank's description, a kind, and the cancel page. Open the cancel page
 yourself before adding it. Leave it out if there is none, and the site offers a web search.
 
-## Before putting it online
+## The live site
 
-- Add the site's address to `source/index.html` as the canonical address, and make the share picture's address a full one.
-- Check domain and trademark registers for the name.
-- Try statements from several real banks.
+GitHub Pages serves the main folder of the `main` branch at https://jkalakoti1.github.io/unrenew/. A push to `main` updates it.
+If the address ever changes, change the canonical, `og:url` and `og:image` addresses in `source/index.html`.
+
+## Still open
+
+- Domain and trademark registers have not been checked for the name.
+- No statement files from real banks have been tried yet.
